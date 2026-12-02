@@ -29,3 +29,5 @@ there no way
 
 
 i don't believe in god for sure
+
+there where no god literally 
