@@ -29,6 +29,3 @@ there no way
 
 
 i don't believe in god for sure
-
-there where no god literally 
-please god give me 6.3 or 6.2 height
