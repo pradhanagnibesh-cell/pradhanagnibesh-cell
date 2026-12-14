@@ -24,14 +24,4 @@ i really say to the bottom of the heart the god is not real if he is in there th
 
 the god is not real for sure..............
 
-there no way
-
-
-
-for sure the good is not real
-
-there no way god exists 
-
-
-
-there is still no way
+there no fuking way god is exits 
